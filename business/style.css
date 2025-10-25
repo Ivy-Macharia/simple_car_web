@@ -1,0 +1,160 @@
+* {
+    background-color: black;
+    color: white;
+    font-size: 26px;
+    font-family: Tahoma;
+    padding: 0 7px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: green;
+    text-align: center;
+    margin-top: 70px;
+}
+
+h2 {
+    color: white;
+    text-align: justify;
+}
+
+p {
+    margin-left: 50px;   
+}
+
+hr {
+    color: yellow;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    overflow: hidden;
+    gap: 50px;
+}
+
+.navbar a {
+    color: blue;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: rgb(129, 194, 129);
+}
+
+.navbar a:visited {
+    color: green;
+}
+
+.navbar {
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.split {
+    justify-items: left;
+    width: 100%;
+    display: flex;
+}
+
+img.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    padding: 5px 15px;
+    object-fit: cover;
+}
+
+/* === Popup Styling === */
+.popup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+}
+
+.popup-content {
+    background-color: #111;
+    color: white;
+    border: 2px solid yellow;
+    border-radius: 12px;
+    text-align: center;
+    padding: 30px;
+    width: 350px;
+    box-shadow: 0 0 20px yellow;
+}
+
+.popup-content h2 {
+    color: green;
+    margin-bottom: 10px;
+}
+
+.popup-content input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    margin-bottom: 15px;
+    background-color: #ffff;
+    color: #000000;
+}
+
+.popup-content button {
+    background-color: green;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.popup-content button:hover {
+    background-color: yellow;
+    color: black;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15vh;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    
+}
+
+button:hover {
+    background-color: yellow;
+    color: black;
+}
+.text{
+    text-align: center;
+    margin-top: 80px;
+}
